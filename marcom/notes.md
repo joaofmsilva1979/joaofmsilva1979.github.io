@@ -5,8 +5,6 @@ subtitle: Annotations et réflexions issues de lectures de terrain.
 permalink: /marcom/notes/
 ---
 
-Notes prises lors de la lecture du guide *Marketing & Communication* — Nathalie Carré, CCI Entreprendre, 2015. Ce qui méritait d'être retenu, dans l'ordre où ça m'a frappé.
-
 ## Sur la marque
 
 > « Votre marque est ce que les gens disent de vous lorsque vous n'êtes pas dans la pièce. » — Jeff Bezos

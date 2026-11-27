@@ -29,7 +29,16 @@ p { font-size: 15px; line-height: 1.72; margin: 0 0 12px; }
 .answer .big { font-family: var(--mono); font-weight: 700; font-size: clamp(24px, 5vw, 34px); color: var(--papier); line-height: 1.05; }
 .answer .big::before { content: '— '; color: var(--carmin); font-size: .5em; font-weight: 400; vertical-align: middle; }
 .answer p { color: #C9C2B6; font-size: 13px; line-height: 1.5; margin: 8px 0 0; }
-@media (max-width: 640px) { .answer { grid-template-columns: 1fr; } }
+.answer .lead { grid-column: 1 / -1; border-bottom: 1px solid #333; padding-bottom: 20px; margin-bottom: 2px; }
+.answer .big.xl { font-size: clamp(38px, 9vw, 60px); }
+.answer .leadtxt { font-size: 14.5px; color: #C9C2B6; margin: 10px 0 0; }
+.answer .leadtxt strong { color: var(--papier); }
+.answer .split { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 14px 0 4px; }
+.answer .split > div { border-left: 2px solid #444; padding-left: 12px; }
+.answer .split .v { display: block; font-family: var(--mono); font-weight: 700; font-size: 24px; color: var(--papier); }
+.answer .split .v.c2 { color: #E0705F; }
+.answer .split .t { display: block; font-size: 13px; color: #B8B1A6; line-height: 1.45; margin-top: 4px; }
+@media (max-width: 640px) { .answer { grid-template-columns: 1fr; } .answer .split { grid-template-columns: 1fr; } }
 .scroll { overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; margin: 10px 0 6px; break-inside: avoid; }
 th { font-family: var(--mono); font-size: 9px; letter-spacing: .1em; text-transform: uppercase; color: var(--gris); font-weight: 400; text-align: left; border-bottom: 1px solid var(--encre); padding: 7px 6px; vertical-align: bottom; }
@@ -58,6 +67,15 @@ footer { margin-top: 44px; border-top: 1px solid var(--filet); padding-top: 10px
   <p class="chapo">Sept ans de factures, l'économie réelle de Tempo par an, ce que vaut l'effort des 22 jours rouges, et l'offre qui serait la plus favorable aujourd'hui.</p>
 
   <div class="answer">
+    <div class="lead">
+      <div class="big xl">−1 019 €/an</div>
+      <p class="leadtxt"><strong>2 938 € payés en 2019-20, 1 919 € en 2025-26.</strong> D'où vient cette différence :</p>
+      <div class="split">
+        <div><span class="v">−749 €</span><span class="t">grâce à la baisse de consommation (17 378 → 9 683 kWh, −44 %), malgré la hausse des prix</span></div>
+        <div><span class="v c2">−270 €</span><span class="t">grâce à Tempo (même consommation, comparée à l'ancien HP/HC 12 kVA)</span></div>
+      </div>
+      <p class="leadtxt">Aux prix d'aujourd'hui, la consommation de 2019-20 coûterait ≈ 3 800 € par an. Le premier levier, c'est la consommation. Tempo pèse environ un quart de l'écart.</p>
+    </div>
     <div><div class="big">276 €/an</div><p>Économie Tempo mesurée sur l'année complète 2025-26, par rapport à l'ancien HP/HC 12 kVA.</p></div>
     <div><div class="big">≈ 164 €/an</div><p>Ce que rapporte l'effort des jours rouges, soit ≈ 7,50 € par jour rouge. Sans cet effort, Tempo devient l'offre la plus chère.</p></div>
     <div><div class="big">≈ 2 007 €/an</div><p>Meilleure option aujourd'hui : Tempo en 6 kVA, si le Linky le permet. Sinon Tempo 9 kVA et Ohm Base font jeu égal (≈ 2 050 €).</p></div>

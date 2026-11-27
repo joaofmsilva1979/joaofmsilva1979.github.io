@@ -1,0 +1,168 @@
+---
+sitemap: false
+layout: null
+---
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Réflexion Tempo EDF</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root { --encre:#111; --papier:#F2EDE3; --carmin:#B52B1C; --gris:#7A7A7A; --fond-doux:#EAE4D5; --filet:#D4CEC4;
+  --title:'Playfair Display', Georgia, serif; --body:Georgia, 'Times New Roman', serif; --mono:'JetBrains Mono', 'Courier New', monospace; }
+* { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; background: var(--papier); color: #2A2218; font-family: var(--body); }
+main { max-width: 760px; margin: 0 auto; padding: 48px 16px 64px; }
+.label { font-family: var(--mono); font-size: 10px; letter-spacing: .2em; text-transform: uppercase; color: var(--carmin); }
+h1 { font-family: var(--title); font-weight: 900; font-size: clamp(30px, 6vw, 44px); line-height: 1.08; margin: 10px 0 16px; color: var(--encre); }
+h2 { font-family: var(--title); font-weight: 700; font-size: 20px; color: var(--encre); border-top: 2px solid var(--carmin); padding-top: 10px; margin: 40px 0 10px; }
+h2 .k { font-family: var(--mono); font-size: 11px; color: var(--carmin); font-weight: 400; margin-right: 8px; }
+h3 { font-family: var(--title); font-size: 16px; margin: 22px 0 6px; color: var(--encre); }
+p { font-size: 15px; line-height: 1.72; margin: 0 0 12px; }
+.chapo { font-family: var(--title); font-style: italic; font-size: 17px; line-height: 1.55; color: #3A342C; }
+.num { font-family: var(--mono); font-size: .92em; }
+.note { font-size: 13px; color: #5A5045; line-height: 1.6; }
+.answer { background: var(--encre); color: var(--papier); padding: 24px; margin: 26px 0 8px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; break-inside: avoid; }
+.answer .big { font-family: var(--mono); font-weight: 700; font-size: clamp(24px, 5vw, 34px); color: var(--papier); line-height: 1.05; }
+.answer .big::before { content: '— '; color: var(--carmin); font-size: .5em; font-weight: 400; vertical-align: middle; }
+.answer p { color: #C9C2B6; font-size: 13px; line-height: 1.5; margin: 8px 0 0; }
+@media (max-width: 640px) { .answer { grid-template-columns: 1fr; } }
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; margin: 10px 0 6px; break-inside: avoid; }
+th { font-family: var(--mono); font-size: 9px; letter-spacing: .1em; text-transform: uppercase; color: var(--gris); font-weight: 400; text-align: left; border-bottom: 1px solid var(--encre); padding: 7px 6px; vertical-align: bottom; }
+td { font-size: 14px; border-bottom: 1px solid var(--filet); padding: 7px 6px; }
+td.n, th.n { text-align: right; font-family: var(--mono); font-size: 12.5px; white-space: nowrap; }
+tr.tempo td:first-child { border-left: 2px solid var(--carmin); }
+tr.tot td { background: var(--fond-doux); font-weight: 700; }
+tr.best td { background: var(--fond-doux); }
+.c { color: var(--carmin); }
+.g { color: var(--gris); }
+.box { background: var(--fond-doux); border-left: 2px solid var(--carmin); padding: 12px 16px; margin: 14px 0; break-inside: avoid; }
+.box p { font-size: 14px; margin: 0 0 8px; }
+.box p:last-child { margin: 0; }
+.bar { display: grid; grid-template-columns: 130px 1fr 70px; align-items: center; gap: 10px; font-family: var(--mono); font-size: 12px; margin: 5px 0; }
+.bar span.b { height: 14px; background: var(--encre); display: block; }
+.bar span.b.t { background: var(--carmin); }
+.bar span.v { text-align: right; }
+@media (max-width: 520px) { td, td.n { font-size: 12px; } .bar { grid-template-columns: 96px 1fr 58px; font-size: 11px; } }
+footer { margin-top: 44px; border-top: 1px solid var(--filet); padding-top: 10px; font-family: var(--mono); font-size: 9.5px; letter-spacing: .14em; text-transform: uppercase; color: #B0A99E; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+</style>
+</head>
+<body>
+<main>
+  <div class="label">EDF · Tressange · 27/11/2026</div>
+  <h1>Tempo, année par année&nbsp;: ce qu'on a payé, ce qu'on a gagné</h1>
+  <p class="chapo">Sept ans de factures, l'économie réelle de Tempo par an, ce que vaut l'effort des 22 jours rouges, et l'offre qui serait la plus favorable aujourd'hui.</p>
+
+  <div class="answer">
+    <div><div class="big">276 €/an</div><p>Économie Tempo mesurée sur l'année complète 2025-26, par rapport à l'ancien HP/HC 12 kVA.</p></div>
+    <div><div class="big">≈ 164 €/an</div><p>Ce que rapporte l'effort des jours rouges, soit ≈ 7,50 € par jour rouge. Sans cet effort, Tempo devient l'offre la plus chère.</p></div>
+    <div><div class="big">≈ 2 007 €/an</div><p>Meilleure option aujourd'hui : Tempo en 6 kVA, si le Linky le permet. Sinon Tempo 9 kVA et Ohm Base font jeu égal (≈ 2 050 €).</p></div>
+  </div>
+
+  <!-- ============ 1 ============ -->
+  <h2><span class="k">01</span>Ce qu'on a payé chaque année</h2>
+  <p>EDF facture par « années de facturation » (octobre → octobre jusqu'en 2022, puis avril → avril), pas par années civiles. Le tableau exact est donc celui-ci. Il couvre 7 ans, parce que l'espace client ne remonte pas avant octobre 2019.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Période facturée</th><th>Contrat</th><th class="n">kWh</th><th class="n">Payé TTC</th><th class="n">Ramené<br>à 12 mois</th><th class="n">Même conso<br>en HP/HC 12 kVA</th><th class="n">Économie<br>Tempo</th></tr></thead>
+    <tbody>
+      <tr><td>oct. 2019 → oct. 2020</td><td>HP/HC 12 kVA</td><td class="n">17 378</td><td class="n">2 938 €</td><td class="n">2 930 €</td><td class="n g">=</td><td class="n g">—</td></tr>
+      <tr><td>oct. 2020 → oct. 2021</td><td>HP/HC 12 kVA</td><td class="n">16 616</td><td class="n">2 952 €</td><td class="n">2 952 €</td><td class="n g">=</td><td class="n g">—</td></tr>
+      <tr><td>oct. 2021 → nov. 2022 <span class="g">(13 mois)</span></td><td>HP/HC 12 kVA</td><td class="n">16 722</td><td class="n">3 052 €</td><td class="n">2 737 €</td><td class="n g">=</td><td class="n g">—</td></tr>
+      <tr><td>nov. 2022 → déc. 2024 <span class="g">(25 mois)</span></td><td>HP/HC 12 kVA</td><td class="n">23 573</td><td class="n">5 714 €</td><td class="n">2 788 €</td><td class="n g">=</td><td class="n g">—</td></tr>
+      <tr class="tempo"><td>déc. 2024 → avr. 2025 <span class="g">(hiver)</span></td><td>Tempo 9 kVA</td><td class="n">4 670</td><td class="n">1 059 €</td><td class="n g">hiver seul</td><td class="n">1 146 €</td><td class="n c">107 €</td></tr>
+      <tr class="tempo tot"><td>avr. 2025 → avr. 2026</td><td>Tempo 9 kVA</td><td class="n">9 683</td><td class="n">1 919 €</td><td class="n">1 919 €</td><td class="n">2 189 €</td><td class="n c">276 €</td></tr>
+      <tr class="tempo"><td>avr. 2026 → 26 nov. 2026 <span class="g">(estimé)</span></td><td>Tempo 9 kVA</td><td class="n">4 666</td><td class="n">≈ 906 €</td><td class="n g">en cours</td><td class="n">≈ 1 106 €</td><td class="n c">≈ 200 €</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">Les montants « payés » sont les totaux TTC des factures (abonnement, consommation, taxes). L'économie de 276 € est calculée avec la même méthode des deux côtés (Tempo recalculé à 1 913 €) ; avec le montant réellement facturé, elle serait de 270 €. La dernière ligne vient des relevés Linky et sera confirmée par le bilan d'avril 2027.</p>
+
+  <h3>Par année civile (approximation)</h3>
+  <div class="bar"><span>2020</span><span class="b" style="width:100%"></span><span class="v">2 943 €</span></div>
+  <div class="bar"><span>2021</span><span class="b" style="width:98.7%"></span><span class="v">2 905 €</span></div>
+  <div class="bar"><span>2022</span><span class="b" style="width:93.2%"></span><span class="v">2 742 €</span></div>
+  <div class="bar"><span>2023</span><span class="b" style="width:94.7%"></span><span class="v">2 788 €</span></div>
+  <div class="bar"><span>2024</span><span class="b" style="width:95.7%"></span><span class="v">2 816 €</span></div>
+  <div class="bar"><span>2025 · Tempo</span><span class="b t" style="width:62.4%"></span><span class="v">1 836 €</span></div>
+  <div class="bar"><span>2026* · Tempo</span><span class="b t" style="width:60.4%"></span><span class="v">1 779 €</span></div>
+  <p class="note">2020-2024 : factures réparties au prorata des jours. 2025-2026 : montants calculés par EDF dans le Suivi Conso (Linky). * 2026 arrêté au 26/11. Économie Tempo par année civile, au prorata : ≈ 18 € en 2024 (3 semaines), ≈ 288 € en 2025, ≈ 277 € en 2026 au 26/11.</p>
+
+  <h3>Pourquoi la facture est passée de ≈ 2 950 € à ≈ 1 920 €</h3>
+  <p>Entre 2020-21 et 2025-26, la facture annuelle a baissé de ≈ 1 030 €. Tempo n'explique qu'une partie de cette baisse. La même consommation de 2025-26 facturée en HP/HC 12 kVA aurait coûté 2 189 € : les 763 € de différence avec 2020-21 viennent de la consommation qui a fondu (16 616 → 9 683 kWh) malgré un prix du kWh en forte hausse. Les 276 € restants, c'est Tempo.</p>
+
+  <!-- ============ 2 ============ -->
+  <h2><span class="k">02</span>L'effort des 22 jours rouges vaut-il la différence&nbsp;?</h2>
+  <p>Les jours rouges sont les plus froids de l'hiver. Un jour rouge « normal » devrait donc consommer au moins autant qu'un jour blanc. Or chez vous, c'est l'inverse :</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Année 2025-26</th><th class="n">Jours</th><th class="n">kWh</th><th class="n">kWh par jour</th></tr></thead>
+    <tbody>
+      <tr><td>Jours blancs</td><td class="n">43</td><td class="n">1 712</td><td class="n">39,8</td></tr>
+      <tr class="tempo"><td>Jours rouges</td><td class="n">22</td><td class="n">594</td><td class="n c">27,0</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Vous consommez un tiers de moins les jours rouges. Sans cet effort, ces 22 jours auraient consommé ≈ 876 kWh au lieu de 594, soit <strong>282 kWh de plus</strong>, dont ≈ 209 kWh en heures pleines à 0,7295 €.</p>
+
+  <div class="box">
+    <p><strong>Ce que l'effort rapporte : ≈ 164 € par an</strong>, soit ≈ 7,50 € par jour rouge (prix août 2026). Si l'effort consiste seulement à décaler vers d'autres jours (et non à moins chauffer), le gain net tombe à ≈ 117 € par an.</p>
+    <p><strong>Sans effort, Tempo 9 kVA coûterait ≈ 2 217 € par an</strong>, plus cher que toutes les autres offres du tableau suivant, y compris le tarif réglementé HP/HC (2 179 €).</p>
+    <p><strong>Avec effort, Tempo 9 kVA coûte ≈ 2 053 € par an.</strong> C'est au niveau de la meilleure offre du marché sans contrainte (Ohm Base, ≈ 2 049 €). Aujourd'hui, l'effort sert donc surtout à ne pas perdre d'argent, pas à en gagner.</p>
+  </div>
+  <p>Réponse honnête : face au tarif EDF classique, l'effort rapporte ≈ 126 € par an. Face à la meilleure offre concurrente, il ne rapporte presque plus rien. Il ne vaut le coup que si vous le faites sans inconfort réel : poêle, chauffage d'appoint non électrique, programmation automatique.</p>
+  <p class="note">Hypothèses : quotas officiels de 43 jours blancs et 22 jours rouges par saison (le décompte exact dans l'année avril-avril peut varier de quelques jours) ; un jour rouge sans effort consomme comme un jour blanc moyen, ce qui est une estimation basse puisque les jours rouges sont plus froids.</p>
+
+  <!-- ============ 3 ============ -->
+  <h2><span class="k">03</span>Si on change maintenant&nbsp;: quel abonnement&nbsp;?</h2>
+  <p>Même consommation que l'an dernier (9 683 kWh, 25 % en heures creuses), prix en vigueur en novembre 2026, coût annuel TTC tout compris.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Fournisseur · offre</th><th class="n">Abonnement<br>/ an</th><th class="n">Coût<br>annuel</th><th class="n">vs Tempo<br>actuel</th></tr></thead>
+    <tbody>
+      <tr class="best tempo"><td>EDF Tempo <strong>6 kVA</strong>, avec effort <span class="g">(si les pointes Linky restent sous 6 kVA)</span></td><td class="n">≈ 189,60 €</td><td class="n">≈ 2 007 €</td><td class="n c">−46 €</td></tr>
+      <tr class="best"><td>Ohm Énergie, Base 9 kVA <span class="g">(−7,15 % sur le kWh HT vs tarif réglementé, prix réservé)</span></td><td class="n">≈ 238,56 €</td><td class="n">≈ 2 049 €</td><td class="n">−4 €</td></tr>
+      <tr class="tempo"><td>EDF Tempo 9 kVA, avec effort <span class="g">(actuel)</span></td><td class="n">236,40 €</td><td class="n">2 053 €</td><td class="n">—</td></tr>
+      <tr><td>GEG, Mon Offre Elec Verte Fixe 3 ans, HP/HC 9 kVA <span class="g">(kWh HT bloqué 3 ans)</span></td><td class="n">241,92 €</td><td class="n">≈ 2 066 €</td><td class="n">+13 €</td></tr>
+      <tr><td>Ohm Énergie, HP/HC 9 kVA <span class="g">(−6,5 % HP, −8,5 % HC HT)</span></td><td class="n">≈ 238,56 €</td><td class="n">≈ 2 070 €</td><td class="n">+17 €</td></tr>
+      <tr><td>EDF Zen Online, HP/HC 9 kVA</td><td class="n">238,56 €</td><td class="n">≈ 2 105 €</td><td class="n">+52 €</td></tr>
+      <tr><td>EDF Tarif Bleu, Base 9 kVA <span class="g">(fermée aux nouvelles souscriptions)</span></td><td class="n">238,56 €</td><td class="n">2 161 €</td><td class="n">+107 €</td></tr>
+      <tr><td>EDF Tarif Bleu, HP/HC 9 kVA</td><td class="n">238,56 €</td><td class="n">2 179 €</td><td class="n">+126 €</td></tr>
+      <tr class="tempo"><td>EDF Tempo 9 kVA, <strong>sans</strong> effort jours rouges</td><td class="n">236,40 €</td><td class="n">≈ 2 217 €</td><td class="n">+164 €</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>Ma recommandation</h3>
+  <p><strong>1. Si vous gardez l'effort des jours rouges :</strong> restez chez EDF Tempo et vérifiez si vous pouvez descendre à 6 kVA (≈ 46 € de moins par an). Dans le Suivi Conso, l'option « Afficher la puissance souscrite » montre les pointes. Si elles dépassent 6 kVA, restez en 9.</p>
+  <p><strong>2. Si vous voulez arrêter de surveiller la couleur du jour :</strong> passez chez <strong>Ohm Énergie en option Base</strong>. Pour le même prix que Tempo avec effort (≈ 2 050 €), il n'y a plus aucune contrainte, et vous économisez ≈ 168 € par rapport à un Tempo sans effort. Alternative : GEG Fixe 3 ans, une dizaine d'euros plus cher, mais avec le prix du kWh bloqué 3 ans, intéressant si les prix remontent.</p>
+  <p><strong>Ce que je déconseille :</strong> revenir au tarif réglementé EDF classique (HP/HC ou Base). C'est 107 à 126 € de plus par an, sans contrepartie.</p>
+
+  <div class="box">
+    <p><strong>À vérifier avant de signer.</strong> Pour Ohm, j'ai appliqué les remises affichées sur ohm-energie.com (novembre 2026) au tarif réglementé, et supposé un abonnement au prix du tarif réglementé. La grille exacte est à demander. Les comparateurs affichent aussi une offre « Extra Eco » électricité nettement moins chère (Base 0,164 €/kWh), mais elle n'apparaît plus sur le site d'Ohm : je ne l'ai pas retenue. Pour GEG, les prix viennent de Selectra (vérifiés le 10/11/2026).</p>
+    <p><strong>Deux changements à venir.</strong> Les heures creuses changent à partir du 1er décembre 2026 (réforme Enedis : plages différentes l'été, avec des heures creuses en journée), ce qui peut modifier le calcul HP/HC mais pas celui en Base. Les tarifs réglementés devraient aussi bouger d'environ 3 % le 1er février 2027 (estimation Selectra), y compris Tempo.</p>
+  </div>
+
+  <!-- ============ 4 ============ -->
+  <h2><span class="k">04</span>Comment j'ai raisonné</h2>
+  <h3>Une facture ne dit pas ce qu'on a économisé</h3>
+  <p>Elle dit ce qu'on a payé. Pour savoir ce que Tempo a rapporté, il fallait reprendre la consommation réelle, kWh par kWh et couleur par couleur, puis la facturer avec l'ancien contrat aux prix de chaque date. Je ne compare jamais une année d'avant à une année d'après : la consommation a baissé de 44 % depuis 2020, et cette baisse commence fin 2022, deux ans avant Tempo. Comparer les factures brutes aurait attribué à Tempo un effet qui ne lui appartient pas.</p>
+  <h3>Trouver les bonnes données</h3>
+  <p>Le Suivi Conso ne remonte qu'à 2023 et marque 2024 comme « indisponible ». La bonne source, ce sont les factures annuelles « Facture + Bilan », disponibles de 2020 à 2026 : elles donnent les kWh exacts, les prix HT et les taxes. Pour la date de passage, ta piste Gmail a tranché : le mail EDF du 10/12/2024, confirmé par la première alerte de couleur et la première ligne Tempo facturée le 11/12/2024.</p>
+  <h3>Les prix, et le contrôle qui pouvait échouer</h3>
+  <p>Le tarif réglementé change le 1er février et le 1er août. Les notes de bas de facture indiquent combien de kWh de chaque couleur ont été payés à chaque prix, ce qui donne un découpage exact. Les grilles des options que vous n'aviez pas viennent de Kelwatt et Selectra, recoupées avec tes factures : (prix HT + accise) × 1,2 redonne le TTC publié au centime près. Contrôle final : le coût Tempo 2025-26 recalculé donne 1 912,67 € pour 1 918,65 € facturés, soit 0,31 % d'écart. Si la méthode avait été fausse, ce chiffre l'aurait montré.</p>
+  <h3>Ce qui reste incertain</h3>
+  <p>Les ≈ 200 € depuis avril 2026 sont une estimation Linky : l'été ne compte que des jours bleus, où Tempo gagne à toute heure, et l'hiver en reprendra une partie. Le calcul suppose la même consommation quelle que soit l'offre. Une réclamation EDF sur le comptage, déposée le 30/12/2025, peut encore modifier les montants.</p>
+
+  <footer>
+    <svg width="14" height="14" viewBox="0 0 80 80" fill="none"><circle cx="40" cy="40" r="34" stroke="#B0A99E" stroke-width="1.5" fill="none"/><path d="M 40 40 L 74 40 A 34 34 0 0 1 40 74 Z" fill="#B52B1C"/><circle cx="40" cy="40" r="3" fill="#B0A99E"/></svg>
+    <span>Angles Morts · João Silva · angles-morts.com</span>
+    <span style="margin-left:auto">Calculs : EDF/analyse/*.py · Détails : rapport_EDF_Tempo_2019-2026.pdf</span>
+  </footer>
+</main>
+</body>
+</html>
